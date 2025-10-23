@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text-to-Image Search</title>
+</head>
+<body>
+    <h1>Search for Images with Text</h1>
+    
+    <!-- 确保 form 的 method 是 POST 并且包含正确的 text 字段 -->
+    <form action="/search_text" method="post">
+        <label for="text">Enter your search query:</label>
+        <input type="text" name="text" id="text" required>
+        <button type="submit">Search</button>
+    </form>
+
+</body>
+</html>
